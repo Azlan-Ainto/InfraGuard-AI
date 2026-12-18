@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "infraguard-ai"
+version = "0.0.1"
+description = "Lokale Demo zur Serverinventarisierung mit Python und SQL"
+requires-python = ">=3.11"
+readme = "README.md"
+dependencies = []
+
+[project.optional-dependencies]
+gui = ["PySide6>=6.8,<7"]
+
+[project.scripts]
+infraguard = "infraguard.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
